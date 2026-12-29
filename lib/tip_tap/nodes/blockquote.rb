@@ -16,7 +16,7 @@ module TipTap
       end
 
       def to_markdown(context = Markdown::Context.root)
-        inner = super(context)
+        inner = super
         lines = inner.split("\n", -1)
         quoted = lines.map do |line|
           line.strip.empty? ? ">" : "> #{line}"

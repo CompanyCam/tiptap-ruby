@@ -12,7 +12,7 @@ Gem::Specification.new do |spec|
   spec.description = "A gem for parsing, generating, and rendering TipTap Documents and Nodes using Ruby."
   spec.homepage = "https://github.com/CompanyCam/tiptap-ruby"
   spec.license = "MIT"
-  spec.required_ruby_version = ">= 2.7.0"
+  spec.required_ruby_version = ">= 3.4.0"
 
   spec.metadata["homepage_uri"] = spec.homepage
   spec.metadata["source_code_uri"] = "https://github.com/CompanyCam/tiptap-ruby"
@@ -21,6 +21,6 @@ Gem::Specification.new do |spec|
   spec.files = Dir["*.{md,txt}", "{lib}/**/*"]
   spec.require_paths = ["lib"]
 
-  spec.add_dependency "actionview", ">= 7.0"
-  spec.add_dependency "activesupport", ">= 7.2.3.1"
+  spec.add_dependency "actionview", ">= 8.0"
+  spec.add_dependency "activesupport", ">= 8.1.4"
 end

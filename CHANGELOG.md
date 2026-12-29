@@ -1,5 +1,15 @@
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-29
+
+First official 1.0 release of the gem. Now requires Ruby 3.4.x and actionview/activesupport 8.x.
+
+- Update Nokogiri for CVE vulnerabilities
+- Update crass for CVE vulnerabilities
+- Update rails-html-santizer for CVE vulnerabilities
+- Update activesupport for CVE vulnerabilities
+- Update actionview for CVE vulnerabilities
+
 ## [0.11.0] - 2026-10-14
 
 - Update various gems for CVE vulnerabilities
