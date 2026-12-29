@@ -211,7 +211,7 @@ module TipTap
 
       def escape_link_destination(href)
         escaped = href.gsub("(", "\\(").gsub(")", "\\)")
-        escaped.gsub(/[\s]/) do |char|
+        escaped.gsub(/\s/) do |char|
           (char == " ") ? "%20" : char
         end
       end

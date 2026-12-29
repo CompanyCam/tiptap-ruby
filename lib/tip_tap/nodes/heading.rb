@@ -9,7 +9,7 @@ module TipTap
       self.html_tag = proc { "h#{level}" }
 
       def initialize(content = [], **attributes)
-        super(content, **attributes)
+        super
         uuid = SecureRandom.uuid
         @attrs["id"] = uuid
         @attrs["data-toc-id"] = uuid
